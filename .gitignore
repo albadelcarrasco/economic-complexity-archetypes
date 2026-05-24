@@ -14,8 +14,4 @@ data/input/hs92_country_product_year_4.csv
 
 # Outputs generados por el pipeline
 data/output/
-data/output_v2/
-data/output_viejo/
 
-# Herramientas locales
-.claude/
